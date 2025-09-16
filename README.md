@@ -1,8 +1,4 @@
 
------
-
-### `README.md`
-
 # Unit Test Generator
 
 The Unit Test Generator is a powerful web application that leverages the Gemini API to automatically generate unit tests for your code. By integrating with GitHub, it allows you to easily select files from your repositories and get instant, AI-generated test cases, streamlining your development workflow.

@@ -1,0 +1,14 @@
+# Explicitly ignore the project folders you don't want to push
+hospitalManagement/
+Revision-Practice/
+
+# Ignore sensitive files and common development folders
+application.properties
+.env
+.idea/
+.vscode/
+target/
+build/
+.classpath
+.project
+*.log
